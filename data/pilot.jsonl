@@ -1,0 +1,20 @@
+{"id": "p01", "group": "g01", "lang": "vi", "split": "train", "error": "spelling", "source": "Tôi sẻ gửi thư.", "target": "Tôi sẽ gửi thư.", "origin": "pilot-authored-v1"}
+{"id": "p02", "group": "g02", "lang": "vi", "split": "train", "error": "spelling", "source": "Em đang sữa bài.", "target": "Em đang sửa bài.", "origin": "pilot-authored-v1"}
+{"id": "p03", "group": "g03", "lang": "vi", "split": "train", "error": "grammar", "source": "Lan đã đã về nhà.", "target": "Lan đã về nhà.", "origin": "pilot-authored-v1"}
+{"id": "p04", "group": "g04", "lang": "vi", "split": "train", "error": "structure", "source": "Vì trời mưa nên khiến đường trơn.", "target": "Vì trời mưa nên đường trơn.", "origin": "pilot-authored-v1"}
+{"id": "p05", "group": "g05", "lang": "vi", "split": "train", "error": "clean", "source": "Hôm nay lớp nghỉ học.", "target": "Hôm nay lớp nghỉ học.", "origin": "pilot-authored-v1"}
+{"id": "p06", "group": "g06", "lang": "vi", "split": "train", "error": "clean", "source": "Hà có hai vé xem phim.", "target": "Hà có hai vé xem phim.", "origin": "pilot-authored-v1"}
+{"id": "p07", "group": "g07", "lang": "en", "split": "train", "error": "spelling", "source": "Please chek the date.", "target": "Please check the date.", "origin": "pilot-authored-v1"}
+{"id": "p08", "group": "g08", "lang": "en", "split": "train", "error": "spelling", "source": "I lost my tiket.", "target": "I lost my ticket.", "origin": "pilot-authored-v1"}
+{"id": "p09", "group": "g09", "lang": "en", "split": "train", "error": "grammar", "source": "My sister play chess.", "target": "My sister plays chess.", "origin": "pilot-authored-v1"}
+{"id": "p10", "group": "g10", "lang": "en", "split": "train", "error": "structure", "source": "Tell me when does the bus leave.", "target": "Tell me when the bus leaves.", "origin": "pilot-authored-v1"}
+{"id": "p11", "group": "g11", "lang": "en", "split": "train", "error": "clean", "source": "Lan has two tickets.", "target": "Lan has two tickets.", "origin": "pilot-authored-v1"}
+{"id": "p12", "group": "g12", "lang": "en", "split": "train", "error": "clean", "source": "The train arrived at noon.", "target": "The train arrived at noon.", "origin": "pilot-authored-v1"}
+{"id": "p13", "group": "g13", "lang": "vi", "split": "dev", "error": "spelling", "source": "Tớ sẻ gọi lại.", "target": "Tớ sẽ gọi lại.", "origin": "pilot-authored-v1"}
+{"id": "p14", "group": "g14", "lang": "vi", "split": "dev", "error": "clean", "source": "Nam mua ba quả cam.", "target": "Nam mua ba quả cam.", "origin": "pilot-authored-v1"}
+{"id": "p15", "group": "g15", "lang": "en", "split": "dev", "error": "grammar", "source": "The dog like apples.", "target": "The dog likes apples.", "origin": "pilot-authored-v1"}
+{"id": "p16", "group": "g16", "lang": "en", "split": "dev", "error": "clean", "source": "The lights are on.", "target": "The lights are on.", "origin": "pilot-authored-v1"}
+{"id": "p17", "group": "g17", "lang": "vi", "split": "test", "error": "structure", "source": "Vì nước dâng nên làm ngập con hẻm.", "target": "Vì nước dâng nên con hẻm bị ngập.", "origin": "pilot-authored-v1"}
+{"id": "p18", "group": "g18", "lang": "vi", "split": "test", "error": "clean", "source": "Minh đến lúc chín giờ.", "target": "Minh đến lúc chín giờ.", "origin": "pilot-authored-v1"}
+{"id": "p19", "group": "g19", "lang": "en", "split": "test", "error": "structure", "source": "I know where are the keys.", "target": "I know where the keys are.", "origin": "pilot-authored-v1"}
+{"id": "p20", "group": "g20", "lang": "en", "split": "test", "error": "clean", "source": "The blue bag belongs to Kim.", "target": "The blue bag belongs to Kim.", "origin": "pilot-authored-v1"}
