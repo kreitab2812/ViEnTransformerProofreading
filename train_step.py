@@ -1,4 +1,4 @@
-"""Chay thu mot buoc hoac luu checkpoint sau mot epoch."""
+"""Chay thu mT5, kiem tra hoc lai hai cau hoac luu mot epoch."""
 
 import argparse
 import hashlib
@@ -15,13 +15,57 @@ from prepare_batch import prepare_batch
 from validate_data import read_data
 
 
+def update_weights(model, optimizer, batch):
+    optimizer.zero_grad(set_to_none=True)
+    loss = model(**batch, use_cache=False).loss
+    if not torch.isfinite(loss):
+        raise RuntimeError("Loss không hữu hạn.")
+    loss.backward()
+    optimizer.step()
+    return loss.item()
+
+
+def check_memorization(model, optimizer, tokenizer, rows, device, max_steps, stable_steps=False):
+    batch = prepare_batch(rows, tokenizer).to(device)
+    matches = 0
+    for step in range(max_steps + 1):
+        if step % 10 == 0 or step == max_steps:
+            model.eval()
+            with torch.inference_mode():
+                ids = model.generate(input_ids=batch.input_ids, attention_mask=batch.attention_mask,
+                                     max_new_tokens=64, do_sample=False, num_beams=1)
+            predictions = tokenizer.batch_decode(ids, skip_special_tokens=True)
+            samples = [
+                {"id": row["id"], "target": row["target"], "prediction": prediction}
+                for row, prediction in zip(rows, predictions)
+            ]
+            exact = sum(sample["prediction"] == sample["target"] for sample in samples)
+            record = {"step": step, "exact": exact, "samples": samples}
+            print(json.dumps(record, ensure_ascii=False), flush=True)
+            matches = matches + 1 if exact == len(rows) else 0
+            if matches >= (3 if stable_steps else 1):
+                break
+            model.train(not stable_steps)
+        if step < max_steps:
+            update_weights(model, optimizer, batch)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("data", type=Path)
     parser.add_argument("checkpoint", type=Path)
-    parser.add_argument("--save-epoch", type=Path, metavar="DIR",
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--memorize", type=int, metavar="STEPS",
+                      help="Kiểm tra khả năng học lại hai câu train trong số bước cho trước")
+    mode.add_argument("--save-epoch", type=Path, metavar="DIR",
                         help="Huấn luyện một epoch rồi lưu vào thư mục mới")
+    parser.add_argument("--stable-check", action="store_true",
+                        help="Tắt dropout và yêu cầu ba lần sinh đúng liên tiếp khi học lại hai câu")
     args = parser.parse_args()
+    if args.stable_check and not args.memorize:
+        parser.error("--stable-check dùng cùng --memorize.")
+    if args.memorize is not None and args.memorize < 1:
+        parser.error("Số bước phải dương.")
     if args.save_epoch and args.save_epoch.exists():
         parser.error("Thư mục checkpoint đích đã tồn tại.")
 
@@ -47,6 +91,10 @@ def main():
     optimizer = Adafactor((p for p in model.parameters() if p.requires_grad),
                           lr=0.001, relative_step=False, scale_parameter=False)
 
+    if args.memorize:
+        check_memorization(model, optimizer, tokenizer, rows, device, args.memorize, args.stable_check)
+        return
+
     model.train()
     probe = model.encoder.block[0].layer[0].SelfAttention.q.weight
     before = probe.detach().clone()
@@ -54,13 +102,7 @@ def main():
     losses = []
     for start in range(0, len(rows), 2):
         batch = prepare_batch(rows[start:start + 2], tokenizer).to(device)
-        optimizer.zero_grad(set_to_none=True)
-        loss = model(**batch, use_cache=False).loss
-        if not torch.isfinite(loss):
-            raise RuntimeError("Loss không hữu hạn.")
-        loss.backward()
-        optimizer.step()
-        losses.append(loss.item())
+        losses.append(update_weights(model, optimizer, batch))
     delta = (probe.detach() - before).abs().max().item()
     if not 0 < delta < float("inf"):
         raise RuntimeError("Bước cập nhật trọng số không hợp lệ.")
