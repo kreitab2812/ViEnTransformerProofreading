@@ -1,0 +1,30 @@
+{"id": "s103", "group": "s103", "lang": "vi", "split": "train", "source": "Mình sẻ chờ bạn ở cổng.", "target": "Mình sẽ chờ bạn ở cổng.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s104", "group": "s104", "lang": "vi", "split": "train", "source": "Mai tôi sẻ đóng cửa hàng.", "target": "Mai tôi sẽ đóng cửa hàng.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s105", "group": "s105", "lang": "vi", "split": "train", "source": "Dũng sẻ tặng mẹ một bó hoa.", "target": "Dũng sẽ tặng mẹ một bó hoa.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s106", "group": "s106", "lang": "vi", "split": "train", "source": "Các bạn sẻ bắt đầu lúc sáu giờ.", "target": "Các bạn sẽ bắt đầu lúc sáu giờ.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s107", "group": "s107", "lang": "vi", "split": "train", "source": "Tối nay chị sẻ gọi cho bác.", "target": "Tối nay chị sẽ gọi cho bác.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s108", "group": "s108", "lang": "vi", "split": "train", "source": "Vy sẻ nhận thư vào thứ ba.", "target": "Vy sẽ nhận thư vào thứ ba.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s109", "group": "s109", "lang": "vi", "split": "train", "source": "Lâm sẻ viết lại đoạn văn.", "target": "Lâm sẽ viết lại đoạn văn.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s110", "group": "s110", "lang": "vi", "split": "train", "source": "Bạn ấy sẻ mua sách cũ.", "target": "Bạn ấy sẽ mua sách cũ.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s111", "group": "s111", "lang": "vi", "split": "train", "source": "Đạt sẻ trả tiền vào ngày mai.", "target": "Đạt sẽ trả tiền vào ngày mai.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s112", "group": "s112", "lang": "vi", "split": "train", "source": "Bà sẻ kể chuyện cho em nghe.", "target": "Bà sẽ kể chuyện cho em nghe.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s113", "group": "s113", "lang": "vi", "split": "train", "source": "Chiều nay chúng mình sẻ đi bơi.", "target": "Chiều nay chúng mình sẽ đi bơi.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s114", "group": "s114", "lang": "vi", "split": "train", "source": "Sau bữa trưa, Oanh sẻ dọn bàn.", "target": "Sau bữa trưa, Oanh sẽ dọn bàn.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s115", "group": "s115", "lang": "vi", "split": "train", "source": "Đàn chim sẻ đang tìm hạt kê.", "target": "Đàn chim sẻ đang tìm hạt kê.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s116", "group": "s116", "lang": "vi", "split": "train", "source": "Chim sẻ làm tổ trên cây.", "target": "Chim sẻ làm tổ trên cây.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s117", "group": "s117", "lang": "vi", "split": "train", "source": "Con sẻ nhỏ nhảy lên bàn.", "target": "Con sẻ nhỏ nhảy lên bàn.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s118", "group": "s118", "lang": "vi", "split": "train", "source": "Có ba con chim sẻ ngoài vườn.", "target": "Có ba con chim sẻ ngoài vườn.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s119", "group": "s119", "lang": "vi", "split": "train", "source": "Lũ sẻ ríu rít suốt buổi sáng.", "target": "Lũ sẻ ríu rít suốt buổi sáng.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s120", "group": "s120", "lang": "vi", "split": "train", "source": "Những con chim sẻ nép dưới mái hiên.", "target": "Những con chim sẻ nép dưới mái hiên.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s121", "group": "s121", "lang": "vi", "split": "train", "source": "Hai chú sẻ vừa bay đi.", "target": "Hai chú sẻ vừa bay đi.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s122", "group": "s122", "lang": "vi", "split": "train", "source": "Một chú chim sẻ sà xuống bậc thềm.", "target": "Một chú chim sẻ sà xuống bậc thềm.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s123", "group": "s123", "lang": "vi", "split": "train", "source": "Tôi chia sẻ bức ảnh với em.", "target": "Tôi chia sẻ bức ảnh với em.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s124", "group": "s124", "lang": "vi", "split": "train", "source": "Cô ấy san sẻ công việc cho mọi người.", "target": "Cô ấy san sẻ công việc cho mọi người.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s125", "group": "s125", "lang": "vi", "split": "train", "source": "Nhóm muốn chia sẻ kinh nghiệm học tập.", "target": "Nhóm muốn chia sẻ kinh nghiệm học tập.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s126", "group": "s126", "lang": "vi", "split": "train", "source": "Các bạn chia sẻ niềm vui với nhau.", "target": "Các bạn chia sẻ niềm vui với nhau.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s127", "group": "s127", "lang": "vi", "split": "train", "source": "Hải muốn san sẻ trách nhiệm với bố.", "target": "Hải muốn san sẻ trách nhiệm với bố.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s128", "group": "s128", "lang": "vi", "split": "train", "source": "Bữa nay sữa đã hết.", "target": "Bữa nay sữa đã hết.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s129", "group": "s129", "lang": "vi", "split": "train", "source": "Tôi pha sữa trong bếp.", "target": "Tôi pha sữa trong bếp.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s130", "group": "s130", "lang": "vi", "split": "train", "source": "Bé uống một ly sữa nóng.", "target": "Bé uống một ly sữa nóng.", "error": "clean", "origin": "authored-context-v2"}
+{"id": "s131", "group": "s131", "lang": "vi", "split": "train", "source": "Người thợ sữa chiếc quạt.", "target": "Người thợ sửa chiếc quạt.", "error": "spelling", "origin": "authored-context-v2"}
+{"id": "s132", "group": "s132", "lang": "vi", "split": "train", "source": "Tôi muốn sữa cái bàn.", "target": "Tôi muốn sửa cái bàn.", "error": "spelling", "origin": "authored-context-v2"}

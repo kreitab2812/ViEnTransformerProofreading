@@ -1,0 +1,102 @@
+{"id": "s001", "group": "s001", "lang": "vi", "split": "train", "source": "Bình sẻ đến sớm.", "target": "Bình sẽ đến sớm.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s002", "group": "s002", "lang": "vi", "split": "train", "source": "Bình sẻ mang bánh.", "target": "Bình sẽ mang bánh.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s003", "group": "s003", "lang": "vi", "split": "train", "source": "Bình sẻ đặt lịch.", "target": "Bình sẽ đặt lịch.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s004", "group": "s004", "lang": "vi", "split": "train", "source": "Chị Mai sẻ đến sớm.", "target": "Chị Mai sẽ đến sớm.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s005", "group": "s005", "lang": "vi", "split": "train", "source": "Chị Mai sẻ mang bánh.", "target": "Chị Mai sẽ mang bánh.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s006", "group": "s006", "lang": "vi", "split": "train", "source": "Chị Mai sẻ đặt lịch.", "target": "Chị Mai sẽ đặt lịch.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s007", "group": "s007", "lang": "vi", "split": "train", "source": "Bố sẻ đến sớm.", "target": "Bố sẽ đến sớm.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s008", "group": "s008", "lang": "vi", "split": "train", "source": "Bố sẻ mang bánh.", "target": "Bố sẽ mang bánh.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s009", "group": "s009", "lang": "vi", "split": "train", "source": "Bố sẻ đặt lịch.", "target": "Bố sẽ đặt lịch.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s010", "group": "s010", "lang": "vi", "split": "train", "source": "Anh Tú sẻ đến sớm.", "target": "Anh Tú sẽ đến sớm.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s011", "group": "s011", "lang": "vi", "split": "train", "source": "Anh Tú sẻ mang bánh.", "target": "Anh Tú sẽ mang bánh.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s012", "group": "s012", "lang": "vi", "split": "train", "source": "Anh Tú sẻ đặt lịch.", "target": "Anh Tú sẽ đặt lịch.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s013", "group": "s013", "lang": "vi", "split": "train", "source": "Chú chim sẻ đậu trên mái ngói.", "target": "Chú chim sẻ đậu trên mái ngói.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s014", "group": "s014", "lang": "vi", "split": "train", "source": "Một con sẻ bay tới mái ngói.", "target": "Một con sẻ bay tới mái ngói.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s015", "group": "s015", "lang": "vi", "split": "train", "source": "Chú chim sẻ đậu trên hàng rào.", "target": "Chú chim sẻ đậu trên hàng rào.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s016", "group": "s016", "lang": "vi", "split": "train", "source": "Một con sẻ bay tới hàng rào.", "target": "Một con sẻ bay tới hàng rào.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s017", "group": "s017", "lang": "vi", "split": "train", "source": "Chú chim sẻ đậu trên cửa sổ.", "target": "Chú chim sẻ đậu trên cửa sổ.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s018", "group": "s018", "lang": "vi", "split": "train", "source": "Một con sẻ bay tới cửa sổ.", "target": "Một con sẻ bay tới cửa sổ.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s019", "group": "s019", "lang": "vi", "split": "train", "source": "Chú chim sẻ đậu trên gốc bàng.", "target": "Chú chim sẻ đậu trên gốc bàng.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s020", "group": "s020", "lang": "vi", "split": "train", "source": "Một con sẻ bay tới gốc bàng.", "target": "Một con sẻ bay tới gốc bàng.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s021", "group": "s021", "lang": "vi", "split": "train", "source": "Chú Nam đang sữa xe máy.", "target": "Chú Nam đang sửa xe máy.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s022", "group": "s022", "lang": "vi", "split": "train", "source": "Chú Nam đang sữa đồng hồ.", "target": "Chú Nam đang sửa đồng hồ.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s023", "group": "s023", "lang": "vi", "split": "train", "source": "Chú Nam đang sữa cửa gỗ.", "target": "Chú Nam đang sửa cửa gỗ.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s024", "group": "s024", "lang": "vi", "split": "train", "source": "Chú Nam đang sữa máy tính.", "target": "Chú Nam đang sửa máy tính.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s025", "group": "s025", "lang": "vi", "split": "train", "source": "Bé uống sữa tươi.", "target": "Bé uống sữa tươi.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s026", "group": "s026", "lang": "vi", "split": "train", "source": "Chai sữa nằm trong tủ.", "target": "Chai sữa nằm trong tủ.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s027", "group": "s027", "lang": "vi", "split": "train", "source": "Mẹ mua sữa cho em.", "target": "Mẹ mua sữa cho em.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s028", "group": "s028", "lang": "vi", "split": "train", "source": "Cô ấy thích sữa chua.", "target": "Cô ấy thích sữa chua.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s029", "group": "s029", "lang": "en", "split": "train", "source": "She play cards.", "target": "She plays cards.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s030", "group": "s030", "lang": "en", "split": "train", "source": "My brother play cards.", "target": "My brother plays cards.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s031", "group": "s031", "lang": "en", "split": "train", "source": "The teacher play cards.", "target": "The teacher plays cards.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s032", "group": "s032", "lang": "en", "split": "train", "source": "They play cards.", "target": "They play cards.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s033", "group": "s033", "lang": "en", "split": "train", "source": "The students play cards.", "target": "The students play cards.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s034", "group": "s034", "lang": "en", "split": "train", "source": "I play cards.", "target": "I play cards.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s035", "group": "s035", "lang": "en", "split": "train", "source": "We play cards.", "target": "We play cards.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s036", "group": "s036", "lang": "en", "split": "train", "source": "She like coffee.", "target": "She likes coffee.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s037", "group": "s037", "lang": "en", "split": "train", "source": "My brother like coffee.", "target": "My brother likes coffee.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s038", "group": "s038", "lang": "en", "split": "train", "source": "The teacher like coffee.", "target": "The teacher likes coffee.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s039", "group": "s039", "lang": "en", "split": "train", "source": "They like coffee.", "target": "They like coffee.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s040", "group": "s040", "lang": "en", "split": "train", "source": "The students like coffee.", "target": "The students like coffee.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s041", "group": "s041", "lang": "en", "split": "train", "source": "I like coffee.", "target": "I like coffee.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s042", "group": "s042", "lang": "en", "split": "train", "source": "We like coffee.", "target": "We like coffee.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s043", "group": "s043", "lang": "en", "split": "train", "source": "She read magazines.", "target": "She reads magazines.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s044", "group": "s044", "lang": "en", "split": "train", "source": "My brother read magazines.", "target": "My brother reads magazines.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s045", "group": "s045", "lang": "en", "split": "train", "source": "The teacher read magazines.", "target": "The teacher reads magazines.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s046", "group": "s046", "lang": "en", "split": "train", "source": "They read magazines.", "target": "They read magazines.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s047", "group": "s047", "lang": "en", "split": "train", "source": "The students read magazines.", "target": "The students read magazines.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s048", "group": "s048", "lang": "en", "split": "train", "source": "I read magazines.", "target": "I read magazines.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s049", "group": "s049", "lang": "en", "split": "train", "source": "We read magazines.", "target": "We read magazines.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s050", "group": "s050", "lang": "en", "split": "train", "source": "She need a break.", "target": "She needs a break.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s051", "group": "s051", "lang": "en", "split": "train", "source": "My brother need a break.", "target": "My brother needs a break.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s052", "group": "s052", "lang": "en", "split": "train", "source": "The teacher need a break.", "target": "The teacher needs a break.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s053", "group": "s053", "lang": "en", "split": "train", "source": "They need a break.", "target": "They need a break.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s054", "group": "s054", "lang": "en", "split": "train", "source": "The students need a break.", "target": "The students need a break.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s055", "group": "s055", "lang": "en", "split": "train", "source": "I need a break.", "target": "I need a break.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s056", "group": "s056", "lang": "en", "split": "train", "source": "We need a break.", "target": "We need a break.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s057", "group": "s057", "lang": "en", "split": "train", "source": "She want fruit.", "target": "She wants fruit.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s058", "group": "s058", "lang": "en", "split": "train", "source": "My brother want fruit.", "target": "My brother wants fruit.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s059", "group": "s059", "lang": "en", "split": "train", "source": "The teacher want fruit.", "target": "The teacher wants fruit.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s060", "group": "s060", "lang": "en", "split": "train", "source": "They want fruit.", "target": "They want fruit.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s061", "group": "s061", "lang": "en", "split": "train", "source": "The students want fruit.", "target": "The students want fruit.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s062", "group": "s062", "lang": "en", "split": "train", "source": "I want fruit.", "target": "I want fruit.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s063", "group": "s063", "lang": "en", "split": "train", "source": "We want fruit.", "target": "We want fruit.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s064", "group": "s064", "lang": "en", "split": "train", "source": "She visit museums.", "target": "She visits museums.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s065", "group": "s065", "lang": "en", "split": "train", "source": "My brother visit museums.", "target": "My brother visits museums.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s066", "group": "s066", "lang": "en", "split": "train", "source": "The teacher visit museums.", "target": "The teacher visits museums.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s067", "group": "s067", "lang": "en", "split": "train", "source": "They visit museums.", "target": "They visit museums.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s068", "group": "s068", "lang": "en", "split": "train", "source": "The students visit museums.", "target": "The students visit museums.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s069", "group": "s069", "lang": "en", "split": "train", "source": "I visit museums.", "target": "I visit museums.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s070", "group": "s070", "lang": "en", "split": "train", "source": "We visit museums.", "target": "We visit museums.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s071", "group": "s071", "lang": "en", "split": "train", "source": "She bring lunch.", "target": "She brings lunch.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s072", "group": "s072", "lang": "en", "split": "train", "source": "My brother bring lunch.", "target": "My brother brings lunch.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s073", "group": "s073", "lang": "en", "split": "train", "source": "The teacher bring lunch.", "target": "The teacher brings lunch.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s074", "group": "s074", "lang": "en", "split": "train", "source": "They bring lunch.", "target": "They bring lunch.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s075", "group": "s075", "lang": "en", "split": "train", "source": "The students bring lunch.", "target": "The students bring lunch.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s076", "group": "s076", "lang": "en", "split": "train", "source": "I bring lunch.", "target": "I bring lunch.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s077", "group": "s077", "lang": "en", "split": "train", "source": "We bring lunch.", "target": "We bring lunch.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s078", "group": "s078", "lang": "en", "split": "train", "source": "She cook dinner.", "target": "She cooks dinner.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s079", "group": "s079", "lang": "en", "split": "train", "source": "My brother cook dinner.", "target": "My brother cooks dinner.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s080", "group": "s080", "lang": "en", "split": "train", "source": "The teacher cook dinner.", "target": "The teacher cooks dinner.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s081", "group": "s081", "lang": "en", "split": "train", "source": "They cook dinner.", "target": "They cook dinner.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s082", "group": "s082", "lang": "en", "split": "train", "source": "The students cook dinner.", "target": "The students cook dinner.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s083", "group": "s083", "lang": "en", "split": "train", "source": "I cook dinner.", "target": "I cook dinner.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s084", "group": "s084", "lang": "en", "split": "train", "source": "We cook dinner.", "target": "We cook dinner.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s085", "group": "s085", "lang": "en", "split": "train", "source": "She open the gate.", "target": "She opens the gate.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s086", "group": "s086", "lang": "en", "split": "train", "source": "My brother open the gate.", "target": "My brother opens the gate.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s087", "group": "s087", "lang": "en", "split": "train", "source": "The teacher open the gate.", "target": "The teacher opens the gate.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s088", "group": "s088", "lang": "en", "split": "train", "source": "They open the gate.", "target": "They open the gate.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s089", "group": "s089", "lang": "en", "split": "train", "source": "The students open the gate.", "target": "The students open the gate.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s090", "group": "s090", "lang": "en", "split": "train", "source": "I open the gate.", "target": "I open the gate.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s091", "group": "s091", "lang": "en", "split": "train", "source": "We open the gate.", "target": "We open the gate.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s092", "group": "s092", "lang": "en", "split": "train", "source": "She call a friend.", "target": "She calls a friend.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s093", "group": "s093", "lang": "en", "split": "train", "source": "My brother call a friend.", "target": "My brother calls a friend.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s094", "group": "s094", "lang": "en", "split": "train", "source": "The teacher call a friend.", "target": "The teacher calls a friend.", "error": "grammar", "origin": "synthetic-stability-v1"}
+{"id": "s095", "group": "s095", "lang": "en", "split": "train", "source": "They call a friend.", "target": "They call a friend.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s096", "group": "s096", "lang": "en", "split": "train", "source": "The students call a friend.", "target": "The students call a friend.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s097", "group": "s097", "lang": "en", "split": "train", "source": "I call a friend.", "target": "I call a friend.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s098", "group": "s098", "lang": "en", "split": "train", "source": "We call a friend.", "target": "We call a friend.", "error": "clean", "origin": "synthetic-stability-v1"}
+{"id": "s099", "group": "s099", "lang": "en", "split": "train", "source": "Can you chek the bill?", "target": "Can you check the bill?", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s100", "group": "s100", "lang": "en", "split": "train", "source": "Please chek your mail.", "target": "Please check your mail.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s101", "group": "s101", "lang": "en", "split": "train", "source": "He has a tiket.", "target": "He has a ticket.", "error": "spelling", "origin": "synthetic-stability-v1"}
+{"id": "s102", "group": "s102", "lang": "en", "split": "train", "source": "I bought a train tiket.", "target": "I bought a train ticket.", "error": "spelling", "origin": "synthetic-stability-v1"}

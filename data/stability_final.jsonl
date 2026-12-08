@@ -1,0 +1,16 @@
+{"id": "f01", "group": "f01", "lang": "vi", "source": "Trang sẻ ở lại đến trưa.", "target": "Trang sẽ ở lại đến trưa.", "split": "dev", "error": "spelling", "origin": "authored-final-v1"}
+{"id": "f02", "group": "f02", "lang": "vi", "source": "Chiều thứ sáu, ông ngoại sẻ đến trường.", "target": "Chiều thứ sáu, ông ngoại sẽ đến trường.", "split": "dev", "error": "spelling", "origin": "authored-final-v1"}
+{"id": "f03", "group": "f03", "lang": "vi", "source": "Cô Nhung đang sữa hộp nhạc.", "target": "Cô Nhung đang sửa hộp nhạc.", "split": "dev", "error": "spelling", "origin": "authored-final-v1"}
+{"id": "f04", "group": "f04", "lang": "vi", "source": "Tú đã đã nộp hồ sơ.", "target": "Tú đã nộp hồ sơ.", "split": "dev", "error": "grammar", "origin": "authored-final-v1"}
+{"id": "f05", "group": "f05", "lang": "vi", "source": "Hai con chim sẻ chuyền cành.", "target": "Hai con chim sẻ chuyền cành.", "split": "dev", "error": "clean", "origin": "authored-final-v1"}
+{"id": "f06", "group": "f06", "lang": "vi", "source": "Kiên chia sẻ tấm bản đồ với An.", "target": "Kiên chia sẻ tấm bản đồ với An.", "split": "dev", "error": "clean", "origin": "authored-final-v1"}
+{"id": "f07", "group": "f07", "lang": "vi", "source": "Ly sữa vẫn còn ấm.", "target": "Ly sữa vẫn còn ấm.", "split": "dev", "error": "clean", "origin": "authored-final-v1"}
+{"id": "f08", "group": "f08", "lang": "vi", "source": "Thảo cất 23 chiếc tem vào hộp.", "target": "Thảo cất 23 chiếc tem vào hộp.", "split": "dev", "error": "clean", "origin": "authored-final-v1"}
+{"id": "f09", "group": "f09", "lang": "en", "source": "Could you chek my notes?", "target": "Could you check my notes?", "split": "dev", "error": "spelling", "origin": "authored-final-v1"}
+{"id": "f10", "group": "f10", "lang": "en", "source": "That tiket cost twelve euros.", "target": "That ticket cost twelve euros.", "split": "dev", "error": "spelling", "origin": "authored-final-v1"}
+{"id": "f11", "group": "f11", "lang": "en", "source": "The painter need a ladder.", "target": "The painter needs a ladder.", "split": "dev", "error": "grammar", "origin": "authored-final-v1"}
+{"id": "f12", "group": "f12", "lang": "en", "source": "Every Friday our host cook pasta.", "target": "Every Friday our host cooks pasta.", "split": "dev", "error": "grammar", "origin": "authored-final-v1"}
+{"id": "f13", "group": "f13", "lang": "en", "source": "Tourists need a guide.", "target": "Tourists need a guide.", "split": "dev", "error": "clean", "origin": "authored-final-v1"}
+{"id": "f14", "group": "f14", "lang": "en", "source": "We cook beans on Tuesdays.", "target": "We cook beans on Tuesdays.", "split": "dev", "error": "clean", "origin": "authored-final-v1"}
+{"id": "f15", "group": "f15", "lang": "en", "source": "Those musicians play after lunch.", "target": "Those musicians play after lunch.", "split": "dev", "error": "clean", "origin": "authored-final-v1"}
+{"id": "f16", "group": "f16", "lang": "en", "source": "June saved 23 photos.", "target": "June saved 23 photos.", "split": "dev", "error": "clean", "origin": "authored-final-v1"}
