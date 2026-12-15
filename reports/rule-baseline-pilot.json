@@ -1,0 +1,104 @@
+{
+  "method": "rule_baseline",
+  "note": "Kết quả phụ thuộc vào các dòng dev/test được cung cấp.",
+  "scores": {
+    "vi:dev": {
+      "clean": {
+        "n": 5,
+        "exact_match": 5,
+        "exact_match_pct": 100.0,
+        "edit_precision_pct": 100.0,
+        "edit_recall_pct": 100.0,
+        "edit_f0_5_pct": 100.0,
+        "clean_changed": 0
+      },
+      "grammar": {
+        "n": 1,
+        "exact_match": 1,
+        "exact_match_pct": 100.0,
+        "edit_precision_pct": 100.0,
+        "edit_recall_pct": 100.0,
+        "edit_f0_5_pct": 100.0,
+        "clean_changed": null
+      },
+      "spelling": {
+        "n": 4,
+        "exact_match": 3,
+        "exact_match_pct": 75.0,
+        "edit_precision_pct": 100.0,
+        "edit_recall_pct": 75.0,
+        "edit_f0_5_pct": 93.75,
+        "clean_changed": null
+      }
+    },
+    "vi:test": {
+      "clean": {
+        "n": 1,
+        "exact_match": 1,
+        "exact_match_pct": 100.0,
+        "edit_precision_pct": 100.0,
+        "edit_recall_pct": 100.0,
+        "edit_f0_5_pct": 100.0,
+        "clean_changed": 0
+      },
+      "structure": {
+        "n": 1,
+        "exact_match": 0,
+        "exact_match_pct": 0.0,
+        "edit_precision_pct": 100.0,
+        "edit_recall_pct": 0.0,
+        "edit_f0_5_pct": 0.0,
+        "clean_changed": null
+      }
+    },
+    "en:dev": {
+      "clean": {
+        "n": 5,
+        "exact_match": 5,
+        "exact_match_pct": 100.0,
+        "edit_precision_pct": 100.0,
+        "edit_recall_pct": 100.0,
+        "edit_f0_5_pct": 100.0,
+        "clean_changed": 0
+      },
+      "grammar": {
+        "n": 3,
+        "exact_match": 3,
+        "exact_match_pct": 100.0,
+        "edit_precision_pct": 100.0,
+        "edit_recall_pct": 100.0,
+        "edit_f0_5_pct": 100.0,
+        "clean_changed": null
+      },
+      "spelling": {
+        "n": 2,
+        "exact_match": 2,
+        "exact_match_pct": 100.0,
+        "edit_precision_pct": 100.0,
+        "edit_recall_pct": 100.0,
+        "edit_f0_5_pct": 100.0,
+        "clean_changed": null
+      }
+    },
+    "en:test": {
+      "clean": {
+        "n": 1,
+        "exact_match": 1,
+        "exact_match_pct": 100.0,
+        "edit_precision_pct": 100.0,
+        "edit_recall_pct": 100.0,
+        "edit_f0_5_pct": 100.0,
+        "clean_changed": 0
+      },
+      "structure": {
+        "n": 1,
+        "exact_match": 1,
+        "exact_match_pct": 100.0,
+        "edit_precision_pct": 100.0,
+        "edit_recall_pct": 100.0,
+        "edit_f0_5_pct": 100.0,
+        "clean_changed": null
+      }
+    }
+  }
+}

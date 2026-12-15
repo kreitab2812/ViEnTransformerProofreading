@@ -1,0 +1,62 @@
+{
+  "schema": "vien-proofreading-split-lock-v1",
+  "records": 460,
+  "counts": {
+    "en:dev": 10,
+    "en:test": 2,
+    "en:train": 220,
+    "vi:dev": 10,
+    "vi:test": 2,
+    "vi:train": 216
+  },
+  "files": [
+    {
+      "path": "data/pilot.jsonl",
+      "sha256": "336fe1f7327e44c7c1a5399575fde3cf8dc4b2897a40a24a8ad9f0bb6ba038be",
+      "records": 20,
+      "counts": {
+        "en:dev": 2,
+        "en:test": 2,
+        "en:train": 6,
+        "vi:dev": 2,
+        "vi:test": 2,
+        "vi:train": 6
+      }
+    },
+    {
+      "path": "data/stability_train.jsonl",
+      "sha256": "976e7e66c340356fec8e25da15b4b6a2e30ad6fbe5d08b3b32a2ede0223b2b55",
+      "records": 102,
+      "counts": {
+        "en:train": 74,
+        "vi:train": 28
+      }
+    },
+    {
+      "path": "data/stability_context.jsonl",
+      "sha256": "0f1d6181f1bad29319ffad659d130a5ef2ed423022b8fc325d3b248a1e4deb85",
+      "records": 30,
+      "counts": {
+        "vi:train": 30
+      }
+    },
+    {
+      "path": "data/stability_variants.jsonl",
+      "sha256": "4718141b0c916ffc27a98b797025d973212f7105cf9479031b09ffd5ea49d55b",
+      "records": 292,
+      "counts": {
+        "en:train": 140,
+        "vi:train": 152
+      }
+    },
+    {
+      "path": "data/stability_final.jsonl",
+      "sha256": "da6d43912e8e7fe275d05d1548540283012de2489212149f13179db11c29d172",
+      "records": 16,
+      "counts": {
+        "en:dev": 8,
+        "vi:dev": 8
+      }
+    }
+  ]
+}
