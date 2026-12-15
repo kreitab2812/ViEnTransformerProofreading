@@ -43,6 +43,18 @@ def read_data(path):
                 if row[field] not in choices:
                     raise ValueError(f"{location}: {field} phải thuộc {', '.join(choices)}")
 
+            same_sentence = sentence_key(row["source"]) == sentence_key(row["target"])
+            if (row["error"] == "clean") != same_sentence:
+                raise ValueError(
+                    f"{location}: nhãn clean phải có source = target; bản ghi có lỗi phải có source khác target"
+                )
+            for field in ("source", "target"):
+                text = row[field]
+                if unicodedata.normalize("NFC", text) != text:
+                    raise ValueError(f"{location}: {field} phải ở dạng Unicode NFC")
+                if " ".join(text.split()) != text:
+                    raise ValueError(f"{location}: {field} phải dùng khoảng trắng đơn, không có khoảng trắng đầu/cuối")
+
             record_id = row["id"]
             if record_id in id_lines:
                 raise ValueError(f"{location}: id {record_id!r} đã có ở dòng {id_lines[record_id]}")

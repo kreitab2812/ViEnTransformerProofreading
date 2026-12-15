@@ -141,3 +141,17 @@ Hai lỗi còn lại đều liên quan đến hòa hợp chủ ngữ – động
 | Cách rút phép sửa và giới hạn token khi sinh | [edit_candidates.py](edit_candidates.py) và [predict.py](predict.py) |
 
 Phép thử `--stable-check` dừng khi cả hai câu train khớp đáp án ở ba mốc liên tiếp, mỗi mốc cách nhau 10 bước. Đây là phép chẩn đoán luồng huấn luyện. Bảng đánh giá phía trên dùng 16 câu nằm ngoài tập train.
+
+## Dữ liệu, đối chứng luật và phần việc Hiển
+
+Quy tắc cấp phép, chuẩn hóa, gán nhãn và chia tập được ghi trong [`docs/data-labeling-and-licenses.md`](docs/data-labeling-and-licenses.md). Kiểm tra tính toàn vẹn của các tập bằng:
+
+```powershell
+python freeze_splits.py verify data/splits.lock.json
+```
+
+Đối chứng luật có báo cáo theo ngôn ngữ, split và loại lỗi tại `reports/rule-baseline-pilot.json`:
+
+```powershell
+python evaluate_rules.py data/pilot.jsonl data/stability_final.jsonl --output reports/rule-baseline-pilot.json
+```
