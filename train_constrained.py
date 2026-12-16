@@ -96,7 +96,7 @@ def main():
         directory = Path(tmp) / "checkpoint"
         model.save_pretrained(directory)
         tokenizer.save_pretrained(directory)
-        (directory/"edits.json").write_text(json.dumps(edits, ensure_ascii=False, indent=2))
+        (directory/"edits.json").write_text(json.dumps(edits, ensure_ascii=False, indent=2), encoding="utf-8")
         config = dict(base=str(args.base), epochs=args.epochs, seed=42, lr=0.00015, batch_size=6,
                       optimizer="AdamW", dropout=False, examples=len(examples), train_rows=len(rows), loss=losses,
                       seconds=seconds, device=proofreader.device, gpu=torch.cuda.get_device_name()
